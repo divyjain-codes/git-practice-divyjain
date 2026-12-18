@@ -1,1 +1,2 @@
 I am learning git and git hub
+git tracks changes in my files
